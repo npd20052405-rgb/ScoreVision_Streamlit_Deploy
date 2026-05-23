@@ -1,9 +1,10 @@
-streamlit
-torch
-torchvision
-pandas
-numpy
-Pillow
-PyMuPDF
-opencv-python-headless
-matplotlib
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.41.1
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+pandas==2.2.3
+numpy==1.26.4
+Pillow==10.4.0
+PyMuPDF==1.24.14
+opencv-python-headless==4.10.0.84
+matplotlib==3.9.2
