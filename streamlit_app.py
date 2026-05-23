@@ -101,12 +101,11 @@ def crop_cell(page_img, box, sx, sy):
 
 
 def resolve_path(p):
-    p = str(p).replace("\", "/")
+    p = str(p).replace("\\", "/")
     path = Path(p)
     if path.is_absolute():
         return path
     return BASE / path
-
 
 def page_key_to_index(page_key):
     if str(page_key).startswith("page_"):
