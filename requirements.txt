@@ -1,7 +1,6 @@
---extra-index-url https://download.pytorch.org/whl/cpu
 streamlit==1.41.1
-torch==2.5.1+cpu
-torchvision==0.20.1+cpu
+torch==2.5.1
+torchvision==0.20.1
 pandas==2.2.3
 numpy==1.26.4
 Pillow==10.4.0
